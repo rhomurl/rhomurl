@@ -11,7 +11,7 @@ PHP first, Python and Node when the job needs it. I'd rather own the box than re
 
 - **VENSTEIN** — a PH tech-security e-commerce shop.
 - **Automation tooling** — n8n workflows, Discord/Telegram bots, and AI support agents that quietly kill 60–90% of the repetitive ops work.
-- **Self-hosted everything** — n8n, Postgres, Redis, and Caddy on a VPS behind a Cloudflare Tunnel, because I like knowing how the whole thing actually works.
+- **Self-hosted everything** — n8n, Postgres, Redis, and Caddy on a VPS, because I like knowing how the whole thing actually works.
 
 ### Stack
 
