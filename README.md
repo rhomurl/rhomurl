@@ -3,19 +3,30 @@
 
 ---
 
-PH-based builder working the messy seam between **AI automation**, **Web3 community ops**, and **e-commerce**. I'm the person teams call when something that *should* be automatic is still being done by a human at 2am.
+PH-based builder. I work where **AI automation**, **community ops** and **content** meet.
 
-PHP first, Python and Node when the job needs it. I'd rather own the box than rent the magic, so most of my stuff runs on my own VPS.
+4+ years in Web3 communities. I build the bots, workflows and dashboards that keep them running.
 
-### What I'm building right now
+### What I build
 
-- **VENSTEIN** — a PH tech-security e-commerce shop.
-- **Automation tooling** — n8n workflows, Discord/Telegram bots, and AI support agents that quietly kill 60–90% of the repetitive ops work.
-- **Self-hosted everything** — n8n, Postgres, Redis, and Caddy on a VPS, because I like knowing how the whole thing actually works.
+- **Automation**: n8n workflows, Discord and Telegram bots, AI-assisted support tools
+- **Community ops**: moderation, ticket triage, event tooling
+- **VENSTEIN**: a PH store for security hardware (hardware wallets, security keys)
+
+### Open source
+
+| Project | What it does |
+| --- | --- |
+| [headcount](https://github.com/rhomurl/headcount) | Sponsor-funded event check-ins with an onchain escrow payout, on Base Sepolia |
+| [live-quiz](https://github.com/rhomurl/live-quiz) | Self-hosted live quiz for seminars. Players join by QR, server keeps score |
+| [slack-telegram-bridge](https://github.com/rhomurl/slack-telegram-bridge) | Forwards one Slack user's messages and files to a Telegram group |
+| [headsup](https://github.com/rhomurl/headsup) | A friendly Telegram reminder bot |
+
+Issues and PRs welcome on all of them.
 
 ### Stack
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
@@ -26,6 +37,7 @@ PHP first, Python and Node when the job needs it. I'd rather own the box than re
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
